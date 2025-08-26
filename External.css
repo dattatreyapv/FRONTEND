@@ -1,0 +1,8 @@
+h2{
+    color: color-mix(in srgb, color percentage, color percentage);
+    background-color: darkolivegreen;
+}
+ol{
+    color: rgb(218, 46, 46);
+    background-color: rgb(25, 231, 104);
+}
